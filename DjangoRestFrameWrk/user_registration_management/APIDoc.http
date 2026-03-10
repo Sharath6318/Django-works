@@ -1,0 +1,43 @@
+POST http://127.0.0.1:8000/user/
+Content-Type: application/json
+
+{
+  "user_name": "reha",
+  "email": "reha@gmail.com",
+  "password": "reha@123",
+  "cpassword": "reha@123",
+  "age": 21,
+  "phone_number": "9012345678",
+  "address": "Pune, Maharashtra",
+  "gender": "female"
+}
+
+
+### get all records
+GET http://127.0.0.1:8000/user/
+Accept: application/json
+
+### get particular record
+GET http://127.0.0.1:8000/user/2/
+Accept: application/json
+
+### update record
+PUT http://127.0.0.1:8000/user/4/
+Content-Type: application/json
+
+{
+    "user_name": "Karthik",
+    "email": "karthik@gmail.com",
+    "password": "Karthik@123",
+    "cpassword": "Karthik@123",
+    "age": 31,
+    "phone_number": "9123409876",
+    "address": "Coimbatore, Tamil Nadu",
+    "gender": "male"
+}
+
+### delete record
+DELETE http://127.0.0.1:8000/user/4/
+
+
+

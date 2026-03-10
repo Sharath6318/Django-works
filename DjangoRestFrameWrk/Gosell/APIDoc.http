@@ -1,0 +1,58 @@
+### api call for register
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username" : "django",
+    "password" : "password@123",
+    "email" : "django@gamil.com"
+}
+
+### api call for create Vehicle
+
+POST http://127.0.0.1:8000/vehicle/
+Content-Type: application/json
+Authorization: Basic django:password@123
+
+{
+  "name": "Classic 350",
+  "model": 2018,
+  "brand": "Royal Enfield",
+  "fule_type": "petrol",
+  "owner_condition": 3,
+  "color": "Black",
+  "price": 145000,
+  "running_km": 55000
+}
+
+
+### api call for list vehicle
+GET http://127.0.0.1:8000/vehicle/
+Accept: application/json
+Authorization: Basic django:password@123
+
+### api call for get vehicle
+GET http://127.0.0.1:8000/vehicle/1
+Accept: application/json
+Authorization: Basic python:password@123
+
+###api call for update record
+
+PUT http://127.0.0.1:8000/vehicle/1/
+Content-Type: application/json
+Authorization: Basic django:password@123
+
+{
+  "name": "Swift",
+  "model": 2020,
+  "brand": "Maruti Suzuki",
+  "fule_type": "petrol",
+  "owner_condition": 2,
+  "color": "blue",
+  "price": 650000,
+  "running_km": 42000,
+}
+
+
+DELETE http://127.0.0.1:8000/vehicle/1/
+Authorization: Basic django:password@123

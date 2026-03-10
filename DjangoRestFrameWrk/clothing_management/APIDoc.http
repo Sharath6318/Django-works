@@ -1,0 +1,58 @@
+### add user
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username" : "chandru",
+    "password" : "chandru@123",
+    "email" : "chandru123@gmail.com",
+    "first_name" : "chandru",
+    "last_name" : "N"
+}
+
+### add clothes
+POST http://127.0.0.1:8000/clothes/
+Content-Type: application/json
+Authorization: Basic sharath:sharath@123
+
+  {
+    "name": "Kids Cotton T-Shirt",
+    "category": "Kids",
+    "sub_category": "T-Shirts",
+    "size": "XS",
+    "color": "Yellow",
+    "price": "799.00",
+    "stock": 100,
+    "brand": "Puma",
+    "is_available": true
+  }
+
+### Get all records
+GET http://127.0.0.1:8000/clothes/
+Accept: application/json
+Authorization: Basic sharath:sharath@123
+
+### get One record
+GET http://127.0.0.1:8000/clothes/2/
+Accept: application/json
+Authorization: Basic sharath:sharath@123
+
+### update record
+PUT http://127.0.0.1:8000/clothes/2/
+Content-Type: application/json
+Authorization: Basic sharath:sharath@123
+
+{
+  "name": "Women Floral Dress",
+  "category": "Women",
+  "sub_category": "Dresses",
+  "size": "M",
+  "color": "Red",
+  "price": "2199.00",
+  "stock": 25,
+  "brand": "Zara",
+  "is_available": true
+}
+### delete record
+DELETE http://127.0.0.1:8000/clothes/5/
+Authorization: Basic sharath:sharath@123

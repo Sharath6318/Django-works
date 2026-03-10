@@ -1,0 +1,224 @@
+### api call for register user
+POST http://127.0.0.1:8000/user/
+Content-Type: application/json
+
+{
+    "username":"css",
+    "email":"css12@gmail.com",
+    "phone": 8977634526,
+    "password":"password@123"
+}
+
+### Api call for list users
+GET http://127.0.0.1:8000/user/list/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+# css - bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+# react - 8963744944bbd3234edf6eaf31ed8ecae820a558
+# html - dcb0afc9eacb7bccde7a373e8582d37e266971a3
+# django - 290418cc901c45a3f87093a512ec1fe04e36b31a
+# javascript - 5d953de29700ff6de31b1770c4c4657b7c9a115e
+
+### Api call for token
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"css12@gmail.com",
+    "password":"password@123"
+}
+
+### Api call for list users###############
+GET http://127.0.0.1:8000/user/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+
+### Api call for retrieve user
+GET http://127.0.0.1:8000/users/3/retrive/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+
+### Api call for Create programming language
+POST http://127.0.0.1:8000/language/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+    "name":"HTML"
+}
+
+### Api call for listing programing language
+GET http://127.0.0.1:8000/language/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for delete quiz
+DELETE http://127.0.0.1:8000/languages/3/remove/
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for create quiz
+POST http://127.0.0.1:8000/quizess/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+    "title":"Django basics Quiz",
+    "description":"Django basic knowledge needed.",
+    "programming_language":2,
+    "level":"Beginner",
+    "duration_minutes" :30,
+    "is_published":true
+}
+
+
+### Api call for list quiz
+GET http://127.0.0.1:8000/quizess/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+
+### Api call for retrieve quiz
+GET http://127.0.0.1:8000/quizess/8/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+
+### Api call for update quiz
+PUT http://127.0.0.1:8000/quizess/5/question/1/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+    "title":"Python basics Quiz",
+    "description":"Python basic knowledge needed.",
+    "programming_language":1,
+    "level":"Beginner",
+    "duration_minutes" :35,
+    "is_published":true
+}
+
+
+### Api call for delete quiz
+DELETE http://127.0.0.1:8000/quizess/7/
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for add question
+POST http://127.0.0.1:8000/quiz/5/question/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+    "text" : "Which of the following is a valid way to comment in Python?",
+    "question_type" : "single",
+    "points" : 1
+}
+
+### APi call for List Quiz questions
+GET http://127.0.0.1:8000/quiz/8/question/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for Retrive Question
+GET http://127.0.0.1:8000/quiz/8/question/3/
+Accept: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for update question
+PUT http://127.0.0.1:8000/quiz/8/question/4/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+  {
+    "text": "Which of the following is a valid way to comment in Python??",
+    "question_type": "single",
+    "points": 1
+  }
+
+
+### Api call for delete question
+DELETE http://127.0.0.1:8000/quiz/5/question/2/
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for add choice
+POST http://127.0.0.1:8000/question/4/choice/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+    "option": "All of the above",
+    "is_correct": true
+}
+
+### Api call for list choices
+GET http://127.0.0.1:8000/question/4/choice/
+Accept:  application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for Retrive choice
+GET http://127.0.0.1:8000/question/1/choice/1/
+Accept:  application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+### Api call for update choice
+PUT http://127.0.0.1:8000/question/3/choice/13/
+Content-Type: application/json
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+{
+      "option": "Database connection",
+      "is_correct": false
+}
+
+### Api call for delete choice
+DELETE http://127.0.0.1:8000/question/1/choice/3/
+Authorization: Token 290418cc901c45a3f87093a512ec1fe04e36b31a
+
+
+### Api call for quiz attempt
+POST http://127.0.0.1:8000/quiz/8/attempt/start/
+Content-Type: application/json
+Authorization: Token bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+
+# css - bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+# react - 8963744944bbd3234edf6eaf31ed8ecae820a558
+# html - dcb0afc9eacb7bccde7a373e8582d37e266971a3
+# django - 290418cc901c45a3f87093a512ec1fe04e36b31a
+# javascript - 5d953de29700ff6de31b1770c4c4657b7c9a115e
+
+### Api call for list quiz Attempt
+GET http://127.0.0.1:8000/quiz-attempt/
+Accept: application/json
+Authorization: Token bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+
+
+
+### api call for selecte choices
+POST http://127.0.0.1:8000/quiz-attempt/12/selected-choice/
+Content-Type: application/json
+Authorization: Token bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+
+[
+  
+    { 
+        "question": 3, 
+        "selected_choices": [12] 
+    },
+    { 
+        "question": 4, 
+        "selected_choices": [17] 
+    }
+]
+
+### api call for submit..........
+PUT http://127.0.0.1:8000/quiz-attempt/submit/12/
+Content-Type: application/json
+Authorization: Token bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31
+
+
+### Api call for get quiz attempt results
+GET http://127.0.0.1:8000/attempts/12/
+Accept: application/json
+Authorization: Token bca7ed16826ecaeb1cb0eca0e199b16a1b56cf31

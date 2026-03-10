@@ -1,0 +1,36 @@
+### create records
+POST http://127.0.0.1:8000/hospitals/
+Content-Type: application/json
+
+{
+    "name" : "Kovai Medical Center",
+    "location" : "Coimbatore",
+    "department" : "Cardiology",
+    "docotor_incharge" : "Dr. Suresh",
+    "total_bed" : 350,
+    "avilable_bed" : 95,
+    "contact_number" : 9345678123,
+    "is_emergency" : "True"
+}
+
+###list records
+
+GET http://127.0.0.1:8000/hospitals?is_emergency=True
+Accept: application/json
+
+### Retrive record
+GET http://127.0.0.1:8000/hospital/3
+Accept: application/json
+
+###update record
+PUT  http://127.0.0.1:8000/hospital/3/
+Content-Type: application/json
+
+{
+    "avilable_bed" : 103
+
+}
+
+### delete record
+
+DELETE http://127.0.0.1:8000/hospital/5/

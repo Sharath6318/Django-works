@@ -1,0 +1,16 @@
+###Create records
+
+POST http://127.0.0.1:8000/countries/
+Content-type: application/json
+
+{
+    "name": "India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "population": 1400000000,
+    "area": 3287263,
+    "currency": "INR",
+    "language": "Hindi",
+    "is_independent": true
+}

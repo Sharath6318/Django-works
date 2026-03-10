@@ -1,0 +1,36 @@
+### create products
+POST http://127.0.0.1:8000/shop/
+Content-Type: application/json
+
+{
+    "product_name": "Running Shoes",
+    "category": "Footwear",
+    "price": 3499,
+    "stock_quantity": 40,
+    "brand": "Nike",
+    "is_avilable": true
+}
+
+### list all products
+GET http://127.0.0.1:8000/shop/
+Accept: application/json
+
+###Retrive one record
+GET http://127.0.0.1:8000/shop/4
+Accept: application/json
+
+
+### Update Product
+PUT http://127.0.0.1:8000/shop/4/
+Content-Type: application/json
+
+{
+    "product_name": "Running Shoes",
+    "price": 3599,
+    "stock_quantity": 30,
+    "brand": "Nike",
+    "is_avilable": true
+}
+
+### delete record
+DELETE http://127.0.0.1:8000/shop/5/

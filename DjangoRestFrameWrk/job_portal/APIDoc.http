@@ -1,0 +1,56 @@
+POST http://127.0.0.1:8000/jobs/
+Content-Type: application/json
+
+{
+    "title": "Backend Developer",
+    "company": "Wipro",
+    "location": "Pune",
+    "job_type": "full_time",
+    "experience": 1,
+    "salary": 800000,
+    "skills": "Python, Django, MySQL, REST API",
+    "is_remote": false,
+    "is_active": true
+}
+
+### get all 
+
+GET http://127.0.0.1:8000/jobs/
+Accept: application/json
+
+### retrive reocord
+GET http://127.0.0.1:8000/job/3/
+Accept: application/json
+
+
+### update record
+PUT http://127.0.0.1:8000/job/2/
+Content-Type: application/json
+
+  {
+    "title": "Python Developer",
+    "location": "Bangalore",
+    "job_type": "full_time",
+    "experience": 2,
+    "salary": 800000,
+    "skills": "Python, Django, REST API, PostgreSQL",
+    "is_remote": false,
+    "is_active": true
+  }
+
+### delete record
+DELETE  http://127.0.0.1:8000/job/4/
+
+
+### Register
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+   "username" : "ammu",
+   "password" : "ammu@123",
+   "email" : "ammu@gamil.com",
+   "first_name" : "Ammu",
+   "last_name" : "S"
+}
+
